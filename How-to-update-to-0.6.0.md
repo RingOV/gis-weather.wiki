@@ -1,4 +1,5 @@
-# English
+## [English](https://github.com/RingOV/gis-weather/wiki/How-to-update-to-0.6.0#1st-step)
+## [Русский](https://github.com/RingOV/gis-weather/wiki/How-to-update-to-0.6.0#1-%D1%8B%D0%B9-%D1%88%D0%B0%D0%B3)
 ##  **1st step**
 - Install dependencies (python3-gi, python3-gi-cairo, gir1.2-gtk-3.0)
 
