@@ -40,7 +40,7 @@ For update manually go to http://sourceforge.net/projects/gis-weather/files/gis-
 ##  **1-ый шаг**
 - Установка зависимостей (python3-gi, python3-gi-cairo, gir1.2-gtk-3.0)
 
-Например, в Ubuntu скопируйте в терминал и нажмите Enter:
+Например, для дистрибутивов семейства Debian (Ubuntu) скопируйте в терминал и нажмите Enter:
 
 `sudo apt-get install python3-gi python3-gi-cairo gir1.2-gtk-3.0`
 
