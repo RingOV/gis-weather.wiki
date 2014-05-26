@@ -3,27 +3,27 @@
 ##  **1st step**
 - Install dependencies (python3-gi, python3-gi-cairo, gir1.2-gtk-3.0)
 
-For example in Ubuntu copy to terminal code and hit Enter:
+For example in Debian-based distro (Ubuntu) copy to terminal code and press Enter:
 
 `sudo apt-get install python3-gi python3-gi-cairo gir1.2-gtk-3.0`
 
 ##  **2nd step**
 
-- **Update automatic** or **Update manualy**
+- **Update automatic** or **Update manually**
 
 ### Update automatic
 
 <a target="_blank" href="http://itmages.ru/image/view/1686472/99f9b28c"><img src="http://storage8.static.itmages.ru/i/14/0526/s_1401100621_5249623_99f9b28c11.png" /></a>
 
-- If you click Restart button it's not have sucsess
+- If you click Restart button it's not have success
 
-### Update manualy
+### Update manually
 
-For update manualy go to http://sourceforge.net/projects/gis-weather/files/gis-weather/0.6.0/
+For update manually go to http://sourceforge.net/projects/gis-weather/files/gis-weather/0.6.0/
 
 ##  **3rd step**
 - Close widget
-- Run widget manualy
+- Run widget manually
 - Add to autostart again
 
 <a target="_blank" href="http://itmages.ru/image/view/1686468/db8bcb42"><img src="http://storage7.static.itmages.ru/i/14/0526/s_1401100619_1938239_db8bcb42c6.png" /></a><a target="_blank" href="http://itmages.ru/image/view/1686469/4fd5a222"><img src="http://storage7.static.itmages.ru/i/14/0526/s_1401100619_6655484_4fd5a22202.png" /></a>
