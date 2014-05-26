@@ -1,3 +1,4 @@
+# English
 ##  **1st step**
 - Install dependencies (python3-gi, python3-gi-cairo, gir1.2-gtk-3.0)
 
@@ -33,3 +34,5 @@ For update manualy go to http://sourceforge.net/projects/gis-weather/files/gis-w
 - Change background again
 
 **Enjoy!**
+
+# Русский
