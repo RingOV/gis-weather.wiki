@@ -4,3 +4,4 @@
   * [0.6.3](https://github.com/RingOV/gis-weather/wiki/0.6.x#063)
   * [0.6.4](https://github.com/RingOV/gis-weather/wiki/0.6.x#064)
 * [0.7.x](https://github.com/RingOV/gis-weather/wiki/0.7.x#070)
+  * [0.7.0](https://github.com/RingOV/gis-weather/wiki/0.7.x#070)
