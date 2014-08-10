@@ -1,4 +1,4 @@
-Translation status you can watch here: https://github.com/RingOV/gis-weather/tree/master/po
+Translation status you can watch here: https://github.com/RingOV/gis-weather/tree/master/po#translation-status
 
 If you want translate to your language, you have to follow some steps:
 
@@ -17,4 +17,4 @@ https://github.com/RingOV/gis-weather/archive/master.zip
 10. Run: `python3 gis-weather.py`
 11. Change your language in Settings dialog
 
-Translation status you can watch here: https://github.com/RingOV/gis-weather/tree/master/po
+Translation status you can watch here: https://github.com/RingOV/gis-weather/tree/master/po#translation-status
