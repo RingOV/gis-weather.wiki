@@ -10,7 +10,7 @@ https://github.com/RingOV/gis-weather/archive/master.zip
 5. Open with **Poedit gis-weather-master/po/gis-weather_ru.po**
 6. Save As **gis-weather-master/po/gis-weather_X.po** (**X** - your output: `echo $LANGUAGE`)
 7. Set **Catalog->Properties**
-8. Translate with **Poedit**, and send me your *.po file (mailto:ringov.gisweather@gmail.com)
+8. Translate with **Poedit**, and send your *.po file (mailto:ringov.gisweather@gmail.com)
 9. For testing your work, copy **gis-weather-master/po/gis-weather_X.mo** to **gis-weather-master/i18n/X/LC_MESSAGES** and rename **gis-weather_X.mo** to **gis-weather.mo**
 10. Run: `python3 gis-weather.py`
 11. Change your language in Settings dialog
