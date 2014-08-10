@@ -1,5 +1,7 @@
 * [[Home]]
 * [[What's New]]
+* [[Want to translate?]]
+* [Translation status](https://github.com/RingOV/gis-weather/tree/master/po#translation-status)
   * [[0.6.x]]
     * [[0.6.1|0.6.x#061]]
     * [[0.6.2|0.6.x#062]]
