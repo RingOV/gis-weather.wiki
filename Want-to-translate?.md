@@ -1,11 +1,8 @@
 Localization:
 
 1. Watch your language:
-
 `echo $LANGUAGE`
-
 (for example my output: **ru**)
-
 2. Install **Poedit**
 3. Download Gis Weather latest testing version here:
 
