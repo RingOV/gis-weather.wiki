@@ -14,3 +14,5 @@ https://github.com/RingOV/gis-weather/archive/master.zip
 9. For testing your work, copy **gis-weather-master/po/gis-weather_X.mo** to **gis-weather-master/i18n/X/LC_MESSAGES** and rename **gis-weather_X.mo** to **gis-weather.mo**
 10. Run: `python3 gis-weather.py`
 11. Change your language in Settings dialog
+
+Translation status you can watch here: https://github.com/RingOV/gis-weather/tree/master/po
