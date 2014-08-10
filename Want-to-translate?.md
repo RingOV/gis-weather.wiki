@@ -1,3 +1,5 @@
+Translation status you can watch here: https://github.com/RingOV/gis-weather/tree/master/po
+
 If you want translate to your language, you have to follow some steps:
 
 1. Watch your language:
