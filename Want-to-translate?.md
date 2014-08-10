@@ -1,20 +1,18 @@
 Localization:
 
-Watch your language:
+1. Watch your language:
 
 `echo $LANGUAGE`
 
 (for example my output: **ru**)
 
-Install **Poedit**
-
-Download Gis Weather latest testing version here:
+2. Install **Poedit**
+3. Download Gis Weather latest testing version here:
 
 https://github.com/RingOV/gis-weather/archive/master.zip
 
-Unpack
-
-Open with **Poedit gis-weather-master/po/gis-weather_ru.po**
+4. Unpack
+5. Open with **Poedit gis-weather-master/po/gis-weather_ru.po**
 
 Save As **gis-weather-master/po/gis-weather_X.po** (**X** - your output: echo $LANGUAGE)
 
