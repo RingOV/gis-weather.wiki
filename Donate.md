@@ -6,3 +6,6 @@ via PayPal:
 via WebMoney
 - WMR: **R357044513423**
 - WMZ: **Z364530467043**
+
+via Yandex money
+- **410012275218653**
