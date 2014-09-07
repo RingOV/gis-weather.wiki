@@ -1,4 +1,4 @@
-![](https://db.tt/2LHAHrTP)
+![](https://db.tt/oeyzEITN)
 
 1. [What's New](https://github.com/RingOV/gis-weather/wiki/What%27s-New)
 2. [Want to translate?](https://github.com/RingOV/gis-weather/wiki/Want-to-translate%3F)
