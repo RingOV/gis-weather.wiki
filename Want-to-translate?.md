@@ -1,20 +1,15 @@
-Translation status you can watch here: https://github.com/RingOV/gis-weather/tree/master/po#translation-status
+Translation status you can watch here: https://www.transifex.com/projects/p/gis-weather/
 
 If you want translate to your language, you have to follow some steps:
 
-1. Watch your language:
-`echo $LANGUAGE`
-(for example my output: **ru**)
-2. Install **Poedit**
-3. Download Gis Weather latest testing version here:
-https://github.com/RingOV/gis-weather/archive/master.zip
-4. Unpack
-5. Open with **Poedit gis-weather-master/po/gis-weather_ru.po**
-6. Save As **gis-weather-master/po/gis-weather_X.po** (**X** - your output: `echo $LANGUAGE`)
-7. Set **Catalog->Properties**
-8. Translate with **Poedit**, and send your *.po file (mailto:ringov.gisweather@gmail.com)
-9. For testing your work, copy **gis-weather-master/po/gis-weather_X.mo** to **gis-weather-master/i18n/X/LC_MESSAGES** and rename **gis-weather_X.mo** to **gis-weather.mo**
-10. Run: `python3 gis-weather.py`
-11. Change your language in Settings dialog
+1. Go to https://www.transifex.com/projects/p/gis-weather/ and [LOG IN](https://www.transifex.com/signin).
 
-Translation status you can watch here: https://github.com/RingOV/gis-weather/tree/master/po#translation-status
+2. And go to translate.
+
+- you can Request language
+
+![](http://storage6.static.itmages.ru/i/14/1129/h_1417250539_3498846_3b70573e4c.png)
+
+- or select existing language and Join team
+
+![](http://storage6.static.itmages.ru/i/14/1129/h_1417250539_2050144_15fd937f43.png)
