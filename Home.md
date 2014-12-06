@@ -2,6 +2,6 @@
 2. [Want to translate?](https://github.com/RingOV/gis-weather/wiki/Want-to-translate%3F)
 3. [Translation status](https://github.com/RingOV/gis-weather/tree/master/po#translation-status)
 4. [How to update to 0.6.0](https://github.com/RingOV/gis-weather/wiki/How-to-update-to-0.6.0)
-5. [How to: AccuWeather city code]()
+5. [How to: AccuWeather city code](https://github.com/RingOV/gis-weather/wiki/How-to:-AccuWeather-city-code)
 6. [Support](https://github.com/RingOV/gis-weather/wiki/Support)
 7. [Donate](https://github.com/RingOV/gis-weather/wiki/Donate)
