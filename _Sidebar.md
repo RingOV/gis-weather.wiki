@@ -1,6 +1,6 @@
 * [[Home]]
 * [[Want to translate?]]
-* [Translation status](https://github.com/RingOV/gis-weather/tree/master/po#translation-status)
+* [Translation status](https://www.transifex.com/projects/p/gis-weather/)
 * [[What's New]]
   * [[0.6.x]]
     * [[0.6.1|0.6.x#061]]
