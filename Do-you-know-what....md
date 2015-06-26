@@ -1,6 +1,6 @@
   - **Custom backgrounds**
     - You can add custom backgrounds (png, svg, svgz) to home folder by path:
-    - `/home/user/.config/gis-weather/backgrounds/
+    - `/home/user/.config/gis-weather/backgrounds/`
 
 -
 
