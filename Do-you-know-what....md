@@ -7,3 +7,9 @@
   - **Custom icons**
     - You can add custom icons theme (png, svg, svgz) to home folder by path:
     - `/home/user/.config/gis-weather/icons/`
+
+-
+
+  - **Multiple instances**
+    - You can run N instances from terminal:
+    - `gis-weather -i N`
