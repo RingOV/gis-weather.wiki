@@ -13,3 +13,8 @@
   - **Multiple instances**
     - You can run N instances from terminal:
     - `gis-weather -i N`
+
+-
+
+  - **Clear all configuration files**
+    - `rm ~/.config/gis-weather/gw_*`
