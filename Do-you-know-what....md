@@ -18,3 +18,12 @@
 
   - **Clear all configuration files**
     - `rm ~/.config/gis-weather/gw_*`
+
+-
+
+  - **Save current data to files**
+    - You can save current data to files 
+    - ```'save_cur_temp': False,
+    'save_cur_temp_add_scale': False,
+    'save_cur_icon': False,
+    'save_cur_data_path': '',```
