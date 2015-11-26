@@ -16,3 +16,4 @@ What's New
   * [0.7.7](https://github.com/RingOV/gis-weather/wiki/0.7.x#077)
   * [0.7.8](https://github.com/RingOV/gis-weather/wiki/0.7.x#078)
   * [0.7.9](https://github.com/RingOV/gis-weather/wiki/0.7.x#079)
+* [0.8.x](https://github.com/RingOV/gis-weather/wiki/0.8.x#080)
