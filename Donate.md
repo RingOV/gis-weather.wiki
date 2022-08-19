@@ -8,4 +8,4 @@ via WebMoney
 - WMZ: **Z364530467043**
 
 via Yandex money
-- https://money.yandex.ru/to/410012275218653
+- https://yoomoney.ru/to/410012275218653
